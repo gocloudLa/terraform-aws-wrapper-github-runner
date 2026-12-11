@@ -1,5 +1,5 @@
 module "github_runner" {
-  source = "github.com/github-aws-runners/terraform-aws-github-runner?ref=v8.1.1"
+  source = "github.com/github-aws-runners/terraform-aws-github-runner?ref=v8.1.2"
 
   for_each = local.github_runner_instances
 
